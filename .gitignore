@@ -1,0 +1,3 @@
+# Datos del voluntario (certificado y llave) y su configuración: nunca al repo.
+data/
+.env
